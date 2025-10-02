@@ -1,0 +1,12 @@
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
+
+# Python / cache (if you add scripts later)
+__pycache__/
+*.pyc
+
+# Logs & temp
+*.log
+tmp/
